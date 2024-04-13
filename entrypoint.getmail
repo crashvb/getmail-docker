@@ -12,7 +12,7 @@ if [[ ! -e "${EP_RUN}" ]] ; then
 	if [[ ! -e /etc/cron.d/getmail ]] ; then
 		render_template /usr/local/share/getmail/getmail /etc/cron.d/getmail
 	else
-		log "Skipping: getmail ..."
+		log "Skipping: cron template ..."
 	fi
 
 	log "Adapting configuration files ..."
