@@ -20,7 +20,7 @@ The embedded entrypoint script is located at `/etc/entrypoint.d/getmail` and per
  | Variable | Default Value | Description |
  | -------- | ------------- | ----------- |
  | GETMAIL\_RC | | The contents of `<getmaildir>/getmailrc`. |
- | GETMAIL\_RC* | | The contents of `<getmaildir>/rc-*`. For example, `GETMAIL_RCFOO` will create `<getmaildir>`/rc-foo`. |
+ | GETMAIL\_RC* | | The contents of `<getmaildir>/rc-*`. For example, `GETMAIL_RCFOO` will create `<getmaildir>/rc-foo`. |
  | GETMAIL\_SCHEDULE | &ast;/15 &ast; &ast; &ast; &ast; | Schedule section of the getmail crontab entry. |
  | GETMAIL\_VGID | 5000 | Group ID of the virtual mail user. |
  | GETMAIL\_VUID | 5000 | User ID of the virtual mail user. |
