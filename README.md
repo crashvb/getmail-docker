@@ -15,7 +15,7 @@ This docker image contains [getmail](http://pyropus.ca/software/getmail/).
 
 The embedded entrypoint script is located at `/etc/entrypoint.d/getmail` and performs the following actions:
 
-1. A new cron configuration is generated using the following environment variables:
+1. A new getmail configuration is generated using the following environment variables:
 
  | Variable | Default Value | Description |
  | -------- | ------------- | ----------- |
@@ -37,13 +37,8 @@ The embedded entrypoint script is located at `/etc/entrypoint.d/getmail` and per
 /
 ├─ etc/
 │  ├─ getmail/
-│  ├─ entrypoint.d/
-│  │  └─ getmail
-│  ├─ healthcheck.d/
-│  │  └─ cron
-│  └─ supervisor/
-│     └─ config.d/
-│        └─ cron.conf
+│  └─ entrypoint.d/
+│     └─ getmail
 ├─ run/
 │  └─ secrets/
 │     └─ <rc>_password
